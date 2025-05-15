@@ -1,24 +1,62 @@
+# Team 09 - Object Plucking Bot
 
-# Robot Bot Specifications
+##  Project Overview
 
-## Questions, Answers, Objectives, Functions, and Constraints
+The goal is to develop a remotely controlled bot that can **pluck objects efficiently**, remain **stable during operation**, and be **cost-effective to build**. It must meet specified functional and technical constraints to ensure practical usability and performance.
 
-| #  | **Questions**                                           | **Answers**                                                              | **Objective** | **Function** | **Constraint** |
-|----|---------------------------------------------------------|--------------------------------------------------------------------------|---------------|--------------|----------------|
-| 1  | Does it ensure easy remote control operation?           | Yes, it is easily controlled using remote.                                | Yes           |              |                |
-| 2  | Can the bot pluck objects quickly and easily?           | Yes, the bot is quicker and easier.                                      | Yes           |              |                |
-| 3  | Will it stay balanced while working?                    | Yes, it is stable.                                                       | Yes           |              |                |
-| 4  | Can it work with less help from a human?                | Yes, it's automated.                                                     | Yes           |              |                |
-| 5  | Can it adjust to objects of different sizes and shapes? | Yes, it makes adjustment according to the size of the source.            | Yes           |              |                |
-| 6  | Is it cost-effective to build and maintain?             | Yes, it is affordable.                                                   | Yes           |              |                |
-| 7  | Should the production cost be less than 5k?             | Yes, we can make it within 5k.                                           |               |              | Yes            |
-| 8  | How big should the container be to hold enough objects? | It can at least hold 8 to 9 fruits or vegetables of moderate size.       |               |              | Yes            |
-| 9  | How light should the bot be to make it easy to carry?   | It depends on the material we use.                                       |               |              | Yes            |
-| 10 | How strong should the grip be?                          | Yes, it holds the source without damaging the source.                    |               |              | Yes            |
-| 11 | How far should the arm reach?                           | It should reach at least 10 to 12 feet.                                  |               |              | Yes            |
-| 12 | Can it detect and recognize the object properly?        | Yes, it recognizes the object.                                           |               |              | Yes            |
-| 13 | Can the arm rotate or pull to detach the object?        | Yes, it rotates and detaches fruit firmly.                                |               |              | Yes            |
-| 14 | Can the bot give feedback when the task is done?        | Yes, it shows when the task is completed.                                 |               |              | Yes            |
-| 15 | Can it place the object into the container safely?      | Yes, it's safe and reliable.                                             |               |              | Yes            |
-| 16 | Can it grip the object firmly without dropping?         | Yes, it safely collects the source and drops it without damaging.        |               |              | Yes            |
+---
+
+##  Questions & Responses Table
+
+| #  | Questions                                                             | Answers                                         | Objective | Function | Constraint |
+|----|----------------------------------------------------------------------|--------------------------------------------------|-----------|----------|------------|
+| 1  | Does it ensure easy remote control operation?                        | Yes, it is easily controlled using a remote.     | ✅        |          |            |
+| 2  | Can the bot pluck objects quickly and easily?                        | Yes, the bot is quicker and easier.              | ✅        |          |            |
+| 3  | Will it stay balanced while working?                                 | Yes, it is stable.                               | ✅        |          |            |
+| 4  | Can it work manually?                                                | Yes, it will.                                    | ✅        |          |            |
+| 5  | Is it cost effective to build?                                       | Yes, it is affordable.                           | ✅        |          |            |
+| 6  | Will the weight of the bot be a minimum of 5kg?                      | Yes, it will.                                    |           |          | ✅          |
+| 7  | The production cost should be less than 5000.                        | Yes, we can make it within 5000.                 |           |          | ✅          |
+| 8  | Does the bot have 4 wheels?                                          | Yes, it will.                                    |           |          | ✅          |
+| 9  | Minimum arm reach should be 1.5 feet.                                | Yes.                                             |           |          | ✅          |
+| 10 | Can it pluck the object?                                             | Yes, it will.                                    |           | ✅        |            |
+| 11 | Can the arm rotate or pull to detach the object?                     | Yes, it rotates and detaches.                    |           | ✅        |            |
+| 12 | Can the bot give feedback when the task is done or the container is full? | Yes, it shows when the task is completed.   |           | ✅        |            |
+| 13 | Can it place the object into the container safely?                   | Yes, it's safe.                                  |           | ✅        |            |
+| 14 | Can it move in two directions at a time?                             | Yes.                                             |           | ✅        |            |
+| 15 | Can it be controlled using mobile?                                   | Yes.                                             |           |          | ✅          |
+
+---
+
+##  Problem Definition Versions
+
+###  Version 1
+The bot should ensure easy remote control operation and should be capable of plucking objects quickly and easily. It must also stay balanced while working and be cost-effective to build.
+
+###  Version 2
+The bot should ensure easy remote control operation and should be capable of plucking objects quickly and easily. It must also stay balanced while working and be cost-effective to build. The bot should possess these features while maintaining constraints such as:
+- Minimum weight of 5 kg
+- Production cost under ₹5000
+- Having 4 wheels
+- Minimum arm reach of 1.5 feet
+- Be controllable using a mobile device
+
+###  Version 3
+The bot should ensure easy remote control operation and should be capable of plucking objects quickly and easily. It must also stay balanced while working and be cost-effective to build. The bot should possess these features while maintaining constraints such as:
+- Minimum weight of 5 kg
+- Production cost under ₹5000
+- Having four wheels
+- Minimum arm reach of 1.5 feet
+- Mobile control capability
+
+Additionally, the bot must:
+- Efficiently pluck objects
+- Rotate or pull to detach them
+- Provide feedback upon task completion or when the container is full
+- Safely place objects in the container
+- Move in two directions at the same time for enhanced control
+
+---
+
+
 
